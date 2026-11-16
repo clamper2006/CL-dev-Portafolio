@@ -52,13 +52,15 @@ const translations = {
     'projects.viewAll': 'Ver todos los proyectos',
     'projects.viewProject': 'Ver proyecto',
 
-    'project.1.name': 'Flyvest',
-    'project.1.meta': 'App Móvil / Fintech',
-    'project.1.description': 'Plataforma de gestión y cobro para cobradores de campo. Optimizada para rendimiento y facilidad de uso.',
+    'project.1.name': 'STAB Inventario',
+    'project.1.meta': 'PWA / Gestión de Inventario',
+    'project.1.description': 'Sistema de gestión de inventario y stock para empresas. Dashboard con KPIs, alertas de stock bajo, búsqueda avanzada e instalable como app nativa.',
+    'project.1.alt': 'Captura de pantalla de STAB Inventario, sistema de gestión de stock y productos con dashboard de indicadores clave.',
 
     'project.2.name': 'Coach Management',
-    'project.2.meta': 'SaaS / Gestión Deportiva',
-    'project.2.description': 'Plataforma para entrenadores y academias deportivas. Gestión de clientes, rutinas y pagos.',
+    'project.2.meta': 'PWA / Gestión Deportiva',
+    'project.2.description': 'Plataforma para entrenadores deportivos. Gestión de atletas, pagos por práctica, calendario de entrenamientos y exportación de reportes en PDF.',
+    'project.2.alt': 'Captura de pantalla de Coach Management, app de gestión de atletas y pagos para entrenadores deportivos.',
 
     'project.3.name': 'Amplify Studio',
     'project.3.meta': 'Web / Agencia Digital',
@@ -186,13 +188,15 @@ const translations = {
     'projects.viewAll': 'View all projects',
     'projects.viewProject': 'View project',
 
-    'project.1.name': 'Flyvest',
-    'project.1.meta': 'Mobile App / Fintech',
-    'project.1.description': 'Field collection management platform. Optimized for performance and ease of use.',
+    'project.1.name': 'STAB Inventario',
+    'project.1.meta': 'PWA / Inventory Management',
+    'project.1.description': 'Inventory and stock management system for businesses. KPI dashboard, low-stock alerts, advanced search and installable as a native app.',
+    'project.1.alt': 'Screenshot of STAB Inventario, a stock and product management system with a key indicators dashboard.',
 
     'project.2.name': 'Coach Management',
-    'project.2.meta': 'SaaS / Sports Management',
-    'project.2.description': 'Platform for coaches and sports academies. Client management, routines, and payments.',
+    'project.2.meta': 'PWA / Sports Management',
+    'project.2.description': 'Platform for sports coaches. Athlete management, session payment tracking, training calendar, and PDF report export.',
+    'project.2.alt': 'Screenshot of Coach Management, an athlete and payment management app for sports coaches.',
 
     'project.3.name': 'Amplify Studio',
     'project.3.meta': 'Web / Digital Agency',
