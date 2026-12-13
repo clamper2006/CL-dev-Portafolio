@@ -23,24 +23,95 @@
 
 .contact__actions {
   display: flex;
+  flex-direction: column;
   align-items: center;
-  justify-content: center;
-  gap: var(--sp-5);
-  flex-wrap: wrap;
+  gap: var(--sp-4);
 }
 
-.contact__email {
+/* ── CTA principal: WhatsApp ── */
+.contact__cta {
   display: inline-flex;
   align-items: center;
-  gap: var(--sp-2);
-  font-size: var(--fs-md);
-  font-weight: var(--fw-semibold);
-  color: var(--cl-blue);
-  transition: opacity var(--dur-fast);
+  gap: var(--sp-4);
+  max-width: 100%;
+  padding: var(--sp-3) var(--sp-6) var(--sp-3) var(--sp-3);
+  border-radius: var(--radius-full);
+  background: var(--cl-charcoal);
+  color: var(--cl-bg-white);
+  text-align: left;
+  transition: transform var(--dur-base) var(--ease-out),
+              box-shadow var(--dur-base) var(--ease-out),
+              background var(--dur-base) var(--ease-out);
 }
 
-.contact__email:hover {
-  opacity: 0.8;
+.contact__cta:hover {
+  background: #1e2a3a;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.contact__cta-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #ffffff;
+}
+
+.contact__cta-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.contact__cta-text {
+  display: block;
+  min-width: 0;
+}
+
+.contact__cta-label {
+  display: block;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-tight);
+  line-height: var(--lh-snug);
+}
+
+.contact__cta-number {
+  display: block;
+  margin-top: var(--sp-1);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--ls-wide);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.contact__cta-arrow {
+  flex-shrink: 0;
+  margin-left: var(--sp-2);
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.contact__cta:hover .contact__cta-arrow {
+  transform: translateX(4px);
+}
+
+.contact__note {
+  font-size: var(--fs-sm);
+  color: var(--cl-text-secondary);
+}
+
+@media (max-width: 430px) {
+  .contact__cta {
+    width: 100%;
+    padding-right: var(--sp-4);
+  }
+
+  .contact__cta-arrow {
+    margin-left: auto;
+  }
 }
 
 /* ── Differentiated CTAs ── */

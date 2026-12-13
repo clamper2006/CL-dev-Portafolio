@@ -305,43 +305,67 @@
 
         <div class="grid-3col" data-reveal-group>
 
-          <!-- Project 1: STAB Inventario -->
+          <!-- Project 1: Stab -->
           <article class="project-card" data-reveal>
-            <div class="project-card__image">
-              <img
-                src="assets/images/projects/stab-inventario.png"
-                data-i18n-alt="project.1.alt"
-                alt="Captura de pantalla de STAB Inventario, sistema de gestión de stock y productos con dashboard de indicadores clave."
-                loading="lazy"
-                decoding="async"
-                width="800"
-                height="500">
+            <div class="project-card__image project-card__image--collage" data-collage="stab">
+              <div class="collage__shot">
+                <picture>
+                  <source type="image/avif" srcset="assets/images/projects/stab-uso-640.avif 640w, assets/images/projects/stab-uso-960.avif 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <source type="image/webp" srcset="assets/images/projects/stab-uso-640.webp 640w, assets/images/projects/stab-uso-960.webp 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <img
+                    src="assets/images/projects/stab-uso-960.png"
+                    data-i18n-alt="project.1.alt"
+                    alt="Collage de Stab mostrando su logotipo y el panel de resumen con ventas del día, gráfico de siete días e inventario."
+                    loading="lazy"
+                    decoding="async"
+                    width="960"
+                    height="600">
+                </picture>
+              </div>
+              <div class="collage__logo">
+                <img src="assets/images/projects/stab-logo.svg" width="512" height="512" alt="" loading="lazy" decoding="async">
+              </div>
             </div>
             <div class="project-card__info">
               <div class="project-card__header">
-                <h3 class="project-card__name" data-i18n="project.1.name">STAB Inventario</h3>
+                <h3 class="project-card__name" data-i18n="project.1.name">Stab</h3>
                 <svg class="project-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
               </div>
-              <p class="project-card__meta" data-i18n="project.1.meta">PWA / Gestión de Inventario</p>
-              <p class="project-card__description" data-i18n="project.1.description">Sistema de gestión de inventario y stock para empresas. Dashboard con KPIs, alertas de stock bajo, búsqueda avanzada e instalable como app nativa.</p>
-              <a href="https://clamper2006.github.io/Proyecto-investigacionDeOperaciones2/" target="_blank" rel="noopener noreferrer" class="project-card__link">
-                <span data-i18n="projects.viewProject">Ver proyecto</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </a>
+              <p class="project-card__meta" data-i18n="project.1.meta">PWA / Facturación e Inventario</p>
+              <p class="project-card__description" data-i18n="project.1.description">Sistema web para facturación, control de stock y gestión de clientes. Resumen de ventas, alertas automáticas, clasificación ABC y base de datos en la nube con Supabase.</p>
+              <div class="project-card__actions">
+                <a href="https://clamper2006.github.io/Proyecto-investigacionDeOperaciones2/" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                  <span data-i18n="projects.viewProject">Ver proyecto</span><span class="sr-only"> Stab</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+                <a href="https://github.com/clamper2006/Proyecto-investigacionDeOperaciones2" target="_blank" rel="noopener noreferrer" class="project-card__code">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  <span data-i18n="projects.viewCode">Código</span><span class="sr-only"> Stab</span>
+                </a>
+              </div>
             </div>
           </article>
 
           <!-- Project 2: Coach Management -->
           <article class="project-card" data-reveal>
-            <div class="project-card__image">
-              <img
-                src="assets/images/projects/coach-management.png"
-                data-i18n-alt="project.2.alt"
-                alt="Captura de pantalla de Coach Management, app de gestión de atletas y pagos para entrenadores deportivos."
-                loading="lazy"
-                decoding="async"
-                width="800"
-                height="500">
+            <div class="project-card__image project-card__image--collage" data-collage="coach">
+              <div class="collage__shot">
+                <picture>
+                  <source type="image/avif" srcset="assets/images/projects/coach-uso-640.avif 640w, assets/images/projects/coach-uso-960.avif 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <source type="image/webp" srcset="assets/images/projects/coach-uso-640.webp 640w, assets/images/projects/coach-uso-960.webp 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <img
+                    src="assets/images/projects/coach-uso-960.png"
+                    data-i18n-alt="project.2.alt"
+                    alt="Collage de Coach Management mostrando su logotipo y la pantalla de inicio de la app con atletas, pagos y acciones rápidas."
+                    loading="lazy"
+                    decoding="async"
+                    width="960"
+                    height="600">
+                </picture>
+              </div>
+              <div class="collage__logo">
+                <picture><source type="image/webp" srcset="assets/images/projects/coach-logo-256.webp"><img src="assets/images/projects/coach-logo-256.png" width="256" height="256" alt="" loading="lazy" decoding="async"></picture>
+              </div>
             </div>
             <div class="project-card__info">
               <div class="project-card__header">
@@ -350,31 +374,57 @@
               </div>
               <p class="project-card__meta" data-i18n="project.2.meta">PWA / Gestión Deportiva</p>
               <p class="project-card__description" data-i18n="project.2.description">Plataforma para entrenadores deportivos. Gestión de atletas, pagos por práctica, calendario de entrenamientos y exportación de reportes en PDF.</p>
-              <a href="https://clamper2006.github.io/Coach-Management-App/" target="_blank" rel="noopener noreferrer" class="project-card__link">
-                <span data-i18n="projects.viewProject">Ver proyecto</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </a>
+              <div class="project-card__actions">
+                <a href="https://clamper2006.github.io/Coach-Management-App/" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                  <span data-i18n="projects.viewProject">Ver proyecto</span><span class="sr-only"> Coach Management</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+                <a href="https://github.com/clamper2006/Coach-Management-App" target="_blank" rel="noopener noreferrer" class="project-card__code">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  <span data-i18n="projects.viewCode">Código</span><span class="sr-only"> Coach Management</span>
+                </a>
+              </div>
             </div>
           </article>
 
-          <!-- Project 3: Amplify Studio -->
+          <!-- Project 3: PeakNote -->
           <article class="project-card" data-reveal>
-            <div class="project-card__image">
-              <div class="project-card__placeholder">
-                <span>Amplify Studio — Screenshot pendiente</span>
+            <div class="project-card__image project-card__image--collage" data-collage="peaknote">
+              <div class="collage__shot">
+                <picture>
+                  <source type="image/avif" srcset="assets/images/projects/peaknote-uso-640.avif 640w, assets/images/projects/peaknote-uso-960.avif 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <source type="image/webp" srcset="assets/images/projects/peaknote-uso-640.webp 640w, assets/images/projects/peaknote-uso-960.webp 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <img
+                    src="assets/images/projects/peaknote-uso-960.png"
+                    data-i18n-alt="project.3.alt"
+                    alt="Collage de PeakNote mostrando su logotipo y la pantalla operativa de asistencia y evaluación por literales."
+                    loading="lazy"
+                    decoding="async"
+                    width="960"
+                    height="600">
+                </picture>
+              </div>
+              <div class="collage__logo">
+                <picture><source type="image/webp" srcset="assets/images/projects/peaknote-logo-256.webp"><img src="assets/images/projects/peaknote-logo-256.png" width="256" height="256" alt="" loading="lazy" decoding="async"></picture>
               </div>
             </div>
             <div class="project-card__info">
               <div class="project-card__header">
-                <h3 class="project-card__name" data-i18n="project.3.name">Amplify Studio</h3>
+                <h3 class="project-card__name" data-i18n="project.3.name">PeakNote</h3>
                 <svg class="project-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
               </div>
-              <p class="project-card__meta" data-i18n="project.3.meta">Web / Agencia Digital</p>
-              <p class="project-card__description" data-i18n="project.3.description">Sitio web corporativo y panel de gestión para la agencia de desarrollo, Amplify.</p>
-              <a href="https://clamper2006.github.io/amplify/" target="_blank" rel="noopener noreferrer" class="project-card__link">
-                <span data-i18n="projects.viewProject">Ver proyecto</span>
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
-              </a>
+              <p class="project-card__meta" data-i18n="project.3.meta">PWA / Gestión Educativa</p>
+              <p class="project-card__description" data-i18n="project.3.description">Aplicación offline-first para docentes de primaria. Control de asistencia, evaluación por literales (A–E), gestión de matrícula y generación de reportes mensuales en PDF.</p>
+              <div class="project-card__actions">
+                <a href="https://clamper2006.github.io/PeakNote-CA/" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                  <span data-i18n="projects.viewProject">Ver proyecto</span><span class="sr-only"> PeakNote</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+                <a href="https://github.com/clamper2006/PeakNote-CA" target="_blank" rel="noopener noreferrer" class="project-card__code">
+                  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+                  <span data-i18n="projects.viewCode">Código</span><span class="sr-only"> PeakNote</span>
+                </a>
+              </div>
             </div>
           </article>
 
@@ -622,10 +672,17 @@
           </p>
 
           <div class="contact__actions">
-            <a href="mailto:cesarlamper15.03.2006@gmail.com" class="contact__email">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
-              <span>cesarlamper15.03.2006@gmail.com</span>
+            <a href="https://wa.me/584125423946" target="_blank" rel="noopener noreferrer" class="contact__cta">
+              <span class="contact__cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              </span>
+              <span class="contact__cta-text">
+                <span class="contact__cta-label" data-i18n="contact.whatsapp.cta">Escríbeme por WhatsApp</span>
+                <span class="contact__cta-number">+58 412 542 3946</span>
+              </span>
+              <svg class="contact__cta-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
+            <p class="contact__note" data-i18n="contact.whatsapp.note">Trato directo y personalizado, de tú a tú.</p>
           </div>
 
           <div class="contact__routes" data-reveal-group>
@@ -633,7 +690,7 @@
               <p class="contact-route__label" data-i18n="contact.route.1.label">PROYECTO PERSONAL</p>
               <h3 class="contact-route__title" data-i18n="contact.route.1.title">CL Developer</h3>
               <p class="contact-route__text" data-i18n="contact.route.1.text">Para proyectos individuales, consultorías y colaboraciones directas.</p>
-              <a href="mailto:cesarlamper15.03.2006@gmail.com" class="btn btn--primary">
+              <a href="https://wa.me/584125423946" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
                 <span data-i18n="contact.route.1.cta">Contactar</span>
                 <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
               </a>
@@ -688,6 +745,9 @@
           <div class="footer__social">
             <a href="https://github.com/clamper2006" target="_blank" rel="noopener noreferrer" aria-label="GitHub">
               <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
+            </a>
+            <a href="https://wa.me/584125423946" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
             </a>
           </div>
           <div class="lang-switcher">
