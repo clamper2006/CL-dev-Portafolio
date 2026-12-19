@@ -98,6 +98,20 @@
   height: 18px;
 }
 
+/* ── Footer language switcher (sobre fondo oscuro --cl-charcoal) ── */
+.site-footer .lang-switcher__btn {
+  color: rgba(255,255,255,0.5);
+}
+
+.site-footer .lang-switcher__btn.is-active,
+.site-footer .lang-switcher__btn:hover {
+  color: rgba(255,255,255,0.95);
+}
+
+.site-footer .lang-switcher__sep {
+  color: rgba(255,255,255,0.25);
+}
+
 /* ── Footer bottom ── */
 .footer__bottom {
   display: flex;
