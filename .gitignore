@@ -1,0 +1,23 @@
+# Sistema y editor
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+*.sw?
+.vscode/
+.idea/
+
+# Entornos y secretos
+.env
+.env.local
+.env.*
+PLAN_*.md
+
+# Dependencias y build
+node_modules/
+dist/
+build/
+out/
+logs/
+.vercel/

@@ -1,0 +1,161 @@
+/* ═══ Contact Section ═══ */
+
+.contact {
+  background: var(--cl-bg-white);
+  text-align: center;
+}
+
+.contact__inner {
+  max-width: 640px;
+  margin-inline: auto;
+}
+
+.contact__title {
+  margin-bottom: var(--sp-5);
+}
+
+.contact__description {
+  font-size: var(--fs-md);
+  color: var(--cl-text-secondary);
+  line-height: var(--lh-relaxed);
+  margin-bottom: var(--sp-8);
+}
+
+.contact__actions {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--sp-4);
+}
+
+/* ── CTA principal: WhatsApp ── */
+.contact__cta {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--sp-4);
+  max-width: 100%;
+  padding: var(--sp-3) var(--sp-6) var(--sp-3) var(--sp-3);
+  border-radius: var(--radius-full);
+  background: var(--cl-charcoal);
+  color: var(--cl-bg-white);
+  text-align: left;
+  transition: transform var(--dur-base) var(--ease-out),
+              box-shadow var(--dur-base) var(--ease-out),
+              background var(--dur-base) var(--ease-out);
+}
+
+.contact__cta:hover {
+  background: #1e2a3a;
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-lg);
+}
+
+.contact__cta-icon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #25D366;
+  color: #ffffff;
+}
+
+.contact__cta-icon svg {
+  width: 30px;
+  height: 30px;
+}
+
+.contact__cta-text {
+  display: block;
+  min-width: 0;
+}
+
+.contact__cta-label {
+  display: block;
+  font-size: var(--fs-md);
+  font-weight: var(--fw-bold);
+  letter-spacing: var(--ls-tight);
+  line-height: var(--lh-snug);
+}
+
+.contact__cta-number {
+  display: block;
+  margin-top: var(--sp-1);
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--ls-wide);
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.contact__cta-arrow {
+  flex-shrink: 0;
+  margin-left: var(--sp-2);
+  transition: transform var(--dur-fast) var(--ease-out);
+}
+
+.contact__cta:hover .contact__cta-arrow {
+  transform: translateX(4px);
+}
+
+.contact__note {
+  font-size: var(--fs-sm);
+  color: var(--cl-text-secondary);
+}
+
+@media (max-width: 430px) {
+  .contact__cta {
+    width: 100%;
+    padding-right: var(--sp-4);
+  }
+
+  .contact__cta-arrow {
+    margin-left: auto;
+  }
+}
+
+/* ── Differentiated CTAs ── */
+.contact__routes {
+  display: flex;
+  gap: var(--sp-6);
+  justify-content: center;
+  margin-top: var(--sp-8);
+  flex-wrap: wrap;
+}
+
+.contact-route {
+  text-align: center;
+  padding: var(--sp-6);
+  border-radius: var(--radius-md);
+  border: 1px solid var(--cl-divider);
+  flex: 1;
+  min-width: 240px;
+  max-width: 320px;
+  transition: border-color var(--dur-fast), box-shadow var(--dur-fast);
+}
+
+.contact-route:hover {
+  border-color: var(--cl-blue);
+  box-shadow: var(--shadow-sm);
+}
+
+.contact-route__label {
+  font-size: var(--fs-xs);
+  font-weight: var(--fw-semibold);
+  letter-spacing: var(--ls-wider);
+  text-transform: uppercase;
+  color: var(--cl-text-muted);
+  margin-bottom: var(--sp-3);
+}
+
+.contact-route__title {
+  font-size: var(--fs-lg);
+  font-weight: var(--fw-bold);
+  margin-bottom: var(--sp-3);
+}
+
+.contact-route__text {
+  font-size: var(--fs-sm);
+  color: var(--cl-text-secondary);
+  margin-bottom: var(--sp-4);
+}

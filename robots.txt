@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cl-dev-portafolio.vercel.app/sitemap.xml

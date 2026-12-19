@@ -1,0 +1,30 @@
+.not-found {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: var(--sp-6);
+}
+.not-found__code {
+  font-size: clamp(4rem, 15vw, 8rem);
+  font-weight: var(--fw-bold);
+  color: var(--cl-blue);
+  line-height: 1;
+  margin-bottom: var(--sp-3);
+}
+.not-found__msg {
+  font-size: var(--fs-lg);
+  color: var(--cl-text-secondary);
+  margin-bottom: var(--sp-6);
+}
+.btn-home {
+  display: inline-flex;
+  align-items: center;
+  padding: var(--sp-3) var(--sp-6);
+  background: var(--cl-charcoal);
+  color: var(--cl-bg-white);
+  border-radius: var(--radius-full);
+  font-weight: var(--fw-semibold);
+  font-size: var(--fs-sm);
+}

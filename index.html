@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="es" data-lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; base-uri 'self'; form-action 'self'">
+  <script src="assets/js/boot.js"></script>
+  <title>CL Developer — Ideas que se convierten en productos digitales</title>
+  <meta name="description" content="Portafolio de César Lamper — Desarrollador de software. Diseño y desarrollo web y móvil. Soluciones digitales con impacto real.">
+  <meta name="author" content="César Lamper — CL Developer">
+
+  <!-- Favicon -->
+  <link rel="icon" href="favicon/favicon.svg" type="image/svg+xml">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="CL Developer — Portafolio">
+  <meta property="og:description" content="Ideas que se convierten en productos digitales.">
+  <meta property="og:type" content="website">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@1,400;1,500&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&family=Space+Mono&display=swap" rel="stylesheet">
+
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="assets/css/variables.css">
+  <link rel="stylesheet" href="assets/css/reset.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/layout.css">
+  <link rel="stylesheet" href="assets/css/header.css">
+  <link rel="stylesheet" href="assets/css/hero.css">
+  <link rel="stylesheet" href="assets/css/projects.css">
+  <link rel="stylesheet" href="assets/css/certificates.css">
+  <link rel="stylesheet" href="assets/css/about.css">
+  <link rel="stylesheet" href="assets/css/amplify.css">
+  <link rel="stylesheet" href="assets/css/contact.css">
+  <link rel="stylesheet" href="assets/css/footer.css">
+  <link rel="stylesheet" href="assets/css/utilities.css">
+  <link rel="stylesheet" href="assets/css/responsive.css">
+</head>
+<body>
+
+  <!-- Skip link -->
+  <a href="#main-content" class="skip-link">Ir al contenido principal</a>
+
+  <!-- ═══════════════════════════════════════
+       HEADER
+       ═══════════════════════════════════════ -->
+  <header class="site-header" id="site-header">
+    <div class="header__inner">
+
+      <!-- Logo -->
+      <a href="#inicio" class="header__logo" aria-label="CL Developer — Inicio">
+        <svg viewBox="0 0 177 126" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <path d="M109 0H54C46 0.6 41.5 4 37.4 7L6.2 38.2C4.3 40.5 1 46.5 0 54V63C0 69 2.5 74.5 7 79.5L31.2 103.6C34 105.8 37 107 40 107H79.5V85H47C32 85 21 73.5 21 59V46C21 31 29 19 42 18H92L109 0Z" fill="currentColor"/>
+          <path d="M91.3 29H110V107H166.8L148 126H91.3Z" fill="currentColor"/>
+          <circle cx="167.8" cy="89.4" r="8.6" fill="#3478F6"/>
+        </svg>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="header__nav" aria-label="Navegación principal">
+        <a href="#inicio" class="nav__link is-active" data-i18n="nav.inicio">Inicio</a>
+        <a href="#sobre-mi" class="nav__link" data-i18n="nav.sobre-mi">Sobre mí</a>
+        <a href="#proyectos" class="nav__link" data-i18n="nav.proyectos">Proyectos</a>
+        <a href="#certificados" class="nav__link" data-i18n="nav.certificados">Certificados</a>
+        <a href="#amplify" class="nav__link" data-i18n="nav.amplify">Amplify</a>
+        <a href="#contacto" class="nav__link" data-i18n="nav.contacto">Contacto</a>
+      </nav>
+
+      <!-- Right side: Lang + Mobile button -->
+      <div class="header__actions">
+        <div class="lang-switcher">
+          <button class="lang-switcher__btn is-active" data-lang="es" aria-label="Cambiar a español">ES</button>
+          <span class="lang-switcher__sep">/</span>
+          <button class="lang-switcher__btn" data-lang="en" aria-label="Switch to English">EN</button>
+        </div>
+      </div>
+
+      <!-- Mobile menu button -->
+      <button class="mobile-menu-btn" aria-expanded="false" aria-controls="mobile-menu" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Mobile Menu Overlay -->
+  <div class="mobile-menu" id="mobile-menu" role="dialog" aria-label="Menú de navegación">
+    <nav aria-label="Navegación móvil">
+      <a href="#inicio" class="nav__link" data-i18n="nav.inicio">Inicio</a>
+      <a href="#sobre-mi" class="nav__link" data-i18n="nav.sobre-mi">Sobre mí</a>
+      <a href="#proyectos" class="nav__link" data-i18n="nav.proyectos">Proyectos</a>
+      <a href="#certificados" class="nav__link" data-i18n="nav.certificados">Certificados</a>
+      <a href="#amplify" class="nav__link" data-i18n="nav.amplify">Amplify</a>
+      <a href="#contacto" class="nav__link" data-i18n="nav.contacto">Contacto</a>
+    </nav>
+    <div class="lang-switcher">
+      <button class="lang-switcher__btn is-active" data-lang="es">ES</button>
+      <span class="lang-switcher__sep">/</span>
+      <button class="lang-switcher__btn" data-lang="en">EN</button>
+    </div>
+  </div>
+
+  <main id="main-content">
+
+    <!-- ═══════════════════════════════════════
+         HERO
+         ═══════════════════════════════════════ -->
+    <section class="hero section" id="inicio">
+      <div class="container">
+        <div class="hero__inner">
+
+          <!-- Text -->
+          <div class="hero__content">
+            <p class="eyebrow hero__eyebrow" data-i18n="hero.eyebrow">DESARROLLADOR DE SOFTWARE</p>
+
+            <h1 class="hero__title">
+              <span data-i18n="hero.headline.1">Ideas que se convierten en</span><br>
+              <span class="text-accent" data-i18n="hero.headline.2">productos digitales.</span>
+            </h1>
+
+            <p class="hero__description" data-i18n="hero.description">
+              Desarrollo soluciones web y móviles que combinan diseño, tecnología y estrategia. Acompaño a marcas y personas a construir productos que generan impacto.
+            </p>
+
+            <div class="hero__actions">
+              <a href="#proyectos" class="btn btn--primary">
+                <span data-i18n="hero.cta.primary">Ver proyectos</span>
+                <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+              <a href="#contacto" class="btn btn--secondary">
+                <span data-i18n="hero.cta.secondary">Contactar</span>
+                <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+
+            <!-- Stats -->
+            <div class="hero__stats">
+              <div class="stat">
+                <span class="stat__value" data-i18n="hero.stat.1.value">+1</span>
+                <span class="stat__label" data-i18n="hero.stat.1.label">Año de experiencia</span>
+              </div>
+              <div class="stat">
+                <span class="stat__value" data-i18n="hero.stat.2.value">+7</span>
+                <span class="stat__label" data-i18n="hero.stat.2.label">Proyectos completados</span>
+              </div>
+              <div class="stat">
+                <span class="stat__value" data-i18n="hero.stat.3.value">100%</span>
+                <span class="stat__label" data-i18n="hero.stat.3.label">Compromiso con la calidad</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Parametric Point-Cloud Visual -->
+          <div class="hero__visual">
+            <canvas
+              id="parametric-canvas"
+              class="parametric-canvas"
+              aria-hidden="true"
+            ></canvas>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         ABOUT — «Sobre mí»
+         ═══════════════════════════════════════ -->
+    <section class="about-me" id="sobre-mi" aria-labelledby="about-title">
+      <div class="container">
+
+        <div class="about-me__grid">
+
+          <!-- Etiqueta + título -->
+          <header class="about-me__head">
+            <p class="eyebrow about-me__eyebrow" data-reveal data-delay="1" data-i18n="about.eyebrow">SOBRE MÍ</p>
+            <h2 class="about-me__title" id="about-title" data-reveal data-delay="2">
+              <span data-i18n="about.title.1">Detrás del código hay una persona</span>
+              <span class="text-accent" data-i18n="about.title.2">que busca transformar ideas en soluciones.</span>
+            </h2>
+          </header>
+
+          <!-- Fotografía -->
+          <figure class="about-me__figure" data-reveal data-delay="3">
+            <div class="about-me__plate">
+              <div class="about-me__frame">
+                <picture>
+                  <source type="image/avif"
+                    srcset="assets/img/about/cesar-lamper-480.avif 480w, assets/img/about/cesar-lamper-768.avif 768w, assets/img/about/cesar-lamper-1024.avif 1024w"
+                    sizes="(max-width: 768px) 88vw, (max-width: 1024px) 42vw, 480px">
+                  <source type="image/webp"
+                    srcset="assets/img/about/cesar-lamper-480.webp 480w, assets/img/about/cesar-lamper-768.webp 768w, assets/img/about/cesar-lamper-1024.webp 1024w"
+                    sizes="(max-width: 768px) 88vw, (max-width: 1024px) 42vw, 480px">
+                  <img
+                    src="assets/img/about/cesar-lamper-768.jpg"
+                    srcset="assets/img/about/cesar-lamper-480.jpg 480w, assets/img/about/cesar-lamper-768.jpg 768w, assets/img/about/cesar-lamper-1024.jpg 1024w"
+                    sizes="(max-width: 768px) 88vw, (max-width: 1024px) 42vw, 480px"
+                    width="1024" height="1536"
+                    loading="lazy" decoding="async"
+                    alt="Retrato de César Lamper: joven de cabello rizado, con chaqueta y camisa negras, sobre un fondo oscuro de estudio."
+                    data-i18n-alt="about.photo.alt">
+                </picture>
+              </div>
+              <span class="about-me__marks" aria-hidden="true"></span>
+            </div>
+            <figcaption class="about-me__caption">
+              <span class="about-me__caption-dot" aria-hidden="true"></span>
+              <span data-i18n="about.caption">César Lamper — Desarrollador web y de aplicaciones</span>
+            </figcaption>
+          </figure>
+
+          <!-- Presentación -->
+          <div class="about-me__body">
+            <p class="about-me__lead" data-reveal data-delay="4" data-i18n="about.p1">
+              Mucho gusto, mi nombre es: César Lamper. Soy desarrollador web y de aplicaciones venezolano con más de un año de experiencia. Joven, ambicioso y apasionado por la tecnología que ayuda a resolver problemas reales.
+            </p>
+            <div class="about-me__text" data-reveal data-delay="5">
+              <p data-i18n="about.p2">Trabajo tanto en frontend como en backend, y combino programación, herramientas modernas e inteligencia artificial para construir sitios, aplicaciones y sistemas a la medida de cada necesidad.</p>
+              <p data-i18n="about.p3">Pero lo que más me interesa ocurre antes del código: entender a las personas, conocer sus negocios y detectar qué procesos puede mejorar la tecnología. Un buen sistema no solo funciona: simplifica el trabajo, ahorra tiempo y deja que cada quien se concentre en lo que de verdad importa.</p>
+              <p data-i18n="about.p4">Mi objetivo es convertir ideas y necesidades reales en herramientas digitales útiles, eficientes y listas para crecer.</p>
+            </div>
+            <div class="about-me__actions" data-reveal data-delay="6">
+              <a href="#contacto" class="btn btn--primary about-me__cta">
+                <span data-i18n="about.cta">Hablemos de tu proyecto</span>
+                <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <!-- Skills -->
+        <div class="about-me__skills" data-reveal-group>
+
+          <!-- Frontend -->
+          <div class="skill-group">
+            <div class="skill-group__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <div>
+              <p class="skill-group__title" data-i18n="about.skill.1.title">Frontend</p>
+              <p class="skill-group__items" data-i18n="about.skill.1.items">HTML, CSS, JavaScript, React, Next.js</p>
+            </div>
+          </div>
+
+          <!-- Backend -->
+          <div class="skill-group">
+            <div class="skill-group__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
+            </div>
+            <div>
+              <p class="skill-group__title" data-i18n="about.skill.2.title">Backend</p>
+              <p class="skill-group__items" data-i18n="about.skill.2.items">PHP, SQL, Supabase, Python (aprendiendo)</p>
+            </div>
+          </div>
+
+          <!-- Mobile -->
+          <div class="skill-group">
+            <div class="skill-group__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            </div>
+            <div>
+              <p class="skill-group__title" data-i18n="about.skill.3.title">Mobile</p>
+              <p class="skill-group__items" data-i18n="about.skill.3.items">Flutter</p>
+            </div>
+          </div>
+
+          <!-- Tools -->
+          <div class="skill-group">
+            <div class="skill-group__icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"/></svg>
+            </div>
+            <div>
+              <p class="skill-group__title" data-i18n="about.skill.4.title">Herramientas</p>
+              <p class="skill-group__items" data-i18n="about.skill.4.items">Git</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         PROJECTS
+         ═══════════════════════════════════════ -->
+    <section class="projects section" id="proyectos">
+      <div class="container">
+
+        <div class="section__header" data-reveal>
+          <div class="section__header-row">
+            <div>
+              <p class="eyebrow" data-i18n="projects.eyebrow">PROYECTOS DESTACADOS</p>
+              <h2>
+                <span data-i18n="projects.title.1">Soluciones reales para</span><br>
+                <span class="text-accent" data-i18n="projects.title.2">problemas reales.</span>
+              </h2>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-3col" data-reveal-group>
+
+          <!-- Project 1: Stab -->
+          <article class="project-card" data-reveal>
+            <div class="project-card__image project-card__image--collage" data-collage="stab">
+              <div class="collage__shot">
+                <picture>
+                  <source type="image/avif" srcset="assets/images/projects/stab-uso-640.avif 640w, assets/images/projects/stab-uso-960.avif 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <source type="image/webp" srcset="assets/images/projects/stab-uso-640.webp 640w, assets/images/projects/stab-uso-960.webp 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <img
+                    src="assets/images/projects/stab-uso-960.png"
+                    data-i18n-alt="project.1.alt"
+                    alt="Collage de Stab mostrando su logotipo y el panel de resumen con ventas del día, gráfico de siete días e inventario."
+                    loading="lazy"
+                    decoding="async"
+                    width="960"
+                    height="600">
+                </picture>
+              </div>
+              <div class="collage__logo">
+                <img src="assets/images/projects/stab-logo.svg" width="512" height="512" alt="" loading="lazy" decoding="async">
+              </div>
+            </div>
+            <div class="project-card__info">
+              <div class="project-card__header">
+                <h3 class="project-card__name" data-i18n="project.1.name">Stab</h3>
+                <svg class="project-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </div>
+              <p class="project-card__meta" data-i18n="project.1.meta">PWA / Facturación e Inventario</p>
+              <p class="project-card__description" data-i18n="project.1.description">Sistema web para facturación, control de stock y gestión de clientes. Resumen de ventas, alertas automáticas, clasificación ABC y base de datos en la nube con Supabase.</p>
+              <div class="project-card__actions">
+                <a href="https://stab-inventario.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                  <span data-i18n="projects.viewProject">Ver proyecto</span><span class="sr-only"> Stab</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 2: Coach Management -->
+          <article class="project-card" data-reveal>
+            <div class="project-card__image project-card__image--collage" data-collage="coach">
+              <div class="collage__shot">
+                <picture>
+                  <source type="image/avif" srcset="assets/images/projects/coach-uso-640.avif 640w, assets/images/projects/coach-uso-960.avif 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <source type="image/webp" srcset="assets/images/projects/coach-uso-640.webp 640w, assets/images/projects/coach-uso-960.webp 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <img
+                    src="assets/images/projects/coach-uso-960.png"
+                    data-i18n-alt="project.2.alt"
+                    alt="Collage de Coach Management mostrando su logotipo y la pantalla de inicio de la app con atletas, pagos y acciones rápidas."
+                    loading="lazy"
+                    decoding="async"
+                    width="960"
+                    height="600">
+                </picture>
+              </div>
+              <div class="collage__logo">
+                <picture><source type="image/webp" srcset="assets/images/projects/coach-logo-256.webp"><img src="assets/images/projects/coach-logo-256.png" width="256" height="256" alt="" loading="lazy" decoding="async"></picture>
+              </div>
+            </div>
+            <div class="project-card__info">
+              <div class="project-card__header">
+                <h3 class="project-card__name" data-i18n="project.2.name">Coach Management</h3>
+                <svg class="project-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </div>
+              <p class="project-card__meta" data-i18n="project.2.meta">PWA / Gestión Deportiva</p>
+              <p class="project-card__description" data-i18n="project.2.description">Plataforma para entrenadores deportivos. Gestión de atletas, pagos por práctica, calendario de entrenamientos y exportación de reportes en PDF.</p>
+              <div class="project-card__actions">
+                <a href="https://coach-management-demo.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                  <span data-i18n="projects.viewProject">Ver proyecto</span><span class="sr-only"> Coach Management</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: PeakNote -->
+          <article class="project-card" data-reveal>
+            <div class="project-card__image project-card__image--collage" data-collage="peaknote">
+              <div class="collage__shot">
+                <picture>
+                  <source type="image/avif" srcset="assets/images/projects/peaknote-uso-640.avif 640w, assets/images/projects/peaknote-uso-960.avif 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <source type="image/webp" srcset="assets/images/projects/peaknote-uso-640.webp 640w, assets/images/projects/peaknote-uso-960.webp 960w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 44vw, 410px">
+                  <img
+                    src="assets/images/projects/peaknote-uso-960.png"
+                    data-i18n-alt="project.3.alt"
+                    alt="Collage de PeakNote mostrando su logotipo y la pantalla operativa de asistencia y evaluación por literales."
+                    loading="lazy"
+                    decoding="async"
+                    width="960"
+                    height="600">
+                </picture>
+              </div>
+              <div class="collage__logo">
+                <picture><source type="image/webp" srcset="assets/images/projects/peaknote-logo-256.webp"><img src="assets/images/projects/peaknote-logo-256.png" width="256" height="256" alt="" loading="lazy" decoding="async"></picture>
+              </div>
+            </div>
+            <div class="project-card__info">
+              <div class="project-card__header">
+                <h3 class="project-card__name" data-i18n="project.3.name">PeakNote</h3>
+                <svg class="project-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </div>
+              <p class="project-card__meta" data-i18n="project.3.meta">PWA / Gestión Educativa</p>
+              <p class="project-card__description" data-i18n="project.3.description">Aplicación offline-first para docentes de primaria. Control de asistencia, evaluación por literales (A–E), gestión de matrícula y generación de reportes mensuales en PDF.</p>
+              <div class="project-card__actions">
+                <a href="https://peaknote-app.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-card__link">
+                  <span data-i18n="projects.viewProject">Ver proyecto</span><span class="sr-only"> PeakNote</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+                </a>
+              </div>
+            </div>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CERTIFICATES — «Certificados»
+         ═══════════════════════════════════════ -->
+    <section class="certs section" id="certificados" aria-labelledby="certs-title">
+      <div class="container">
+
+        <div class="section__header" data-reveal>
+          <div class="section__header-row">
+            <div>
+              <p class="eyebrow" data-i18n="certs.eyebrow">CERTIFICACIONES</p>
+              <h2 id="certs-title">
+                <span data-i18n="certs.title.1">Formación continua en IA</span><br>
+                <span class="text-accent" data-i18n="certs.title.2">y ciberseguridad.</span>
+              </h2>
+            </div>
+            <p class="certs__summary" data-i18n="certs.summary">Cuatro certificados y 24 horas de formación con BIG school.</p>
+          </div>
+        </div>
+
+        <div class="certs__layout" data-reveal>
+
+          <!-- Certificado seleccionado -->
+          <div class="certs__stage">
+          <figure class="cert-plate is-active" id="cert-panel-1" role="tabpanel" aria-labelledby="cert-tab-1">
+            <div class="cert-plate__frame">
+              <a class="cert-plate__link" href="assets/certificates/ciberseguridad-hacking-etico.pdf" target="_blank" rel="noopener noreferrer" tabindex="-1">
+                <picture>
+                  <source type="image/avif" srcset="assets/img/certificates/ciberseguridad-hacking-etico-640.avif 640w, assets/img/certificates/ciberseguridad-hacking-etico-1000.avif 1000w, assets/img/certificates/ciberseguridad-hacking-etico-1400.avif 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px">
+                  <source type="image/webp" srcset="assets/img/certificates/ciberseguridad-hacking-etico-640.webp 640w, assets/img/certificates/ciberseguridad-hacking-etico-1000.webp 1000w, assets/img/certificates/ciberseguridad-hacking-etico-1400.webp 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px">
+                  <img src="assets/img/certificates/ciberseguridad-hacking-etico-1000.jpg" srcset="assets/img/certificates/ciberseguridad-hacking-etico-640.jpg 640w, assets/img/certificates/ciberseguridad-hacking-etico-1000.jpg 1000w, assets/img/certificates/ciberseguridad-hacking-etico-1400.jpg 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px" width="1400" height="1082" loading="lazy" decoding="async" alt="Certificado de asistencia al curso de Ciberseguridad y Hacking Ético de BIG school, otorgado a César Alejandro Lamper Rodríguez. Duración: 6 horas. Fecha: 2 de noviembre de 2026." data-i18n-alt="certs.1.alt">
+                </picture>
+              </a>
+            </div>
+            <figcaption class="cert-plate__caption">
+              <a class="cert-plate__open" href="assets/certificates/ciberseguridad-hacking-etico.pdf" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="certs.open">Abrir certificado (PDF)</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <span class="cert-plate__issuer" data-i18n="certs.issuer">Emitido por BIG school</span>
+            </figcaption>
+          </figure>
+          <figure class="cert-plate" id="cert-panel-2" role="tabpanel" aria-labelledby="cert-tab-2">
+            <div class="cert-plate__frame">
+              <a class="cert-plate__link" href="assets/certificates/ia-programa-con-agentes.pdf" target="_blank" rel="noopener noreferrer" tabindex="-1">
+                <picture>
+                  <source type="image/avif" srcset="assets/img/certificates/ia-programa-con-agentes-640.avif 640w, assets/img/certificates/ia-programa-con-agentes-1000.avif 1000w, assets/img/certificates/ia-programa-con-agentes-1400.avif 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px">
+                  <source type="image/webp" srcset="assets/img/certificates/ia-programa-con-agentes-640.webp 640w, assets/img/certificates/ia-programa-con-agentes-1000.webp 1000w, assets/img/certificates/ia-programa-con-agentes-1400.webp 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px">
+                  <img src="assets/img/certificates/ia-programa-con-agentes-1000.jpg" srcset="assets/img/certificates/ia-programa-con-agentes-640.jpg 640w, assets/img/certificates/ia-programa-con-agentes-1000.jpg 1000w, assets/img/certificates/ia-programa-con-agentes-1400.jpg 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px" width="1400" height="1082" loading="lazy" decoding="async" alt="Certificado de iniciación al desarrollo con IA, jornadas «Desarrollo con IA: Programa con Agentes» de BIG school, otorgado a César Alejandro Lamper Rodriguez. Duración: 6 horas. Fecha: 17 de julio de 2026." data-i18n-alt="certs.2.alt">
+                </picture>
+              </a>
+            </div>
+            <figcaption class="cert-plate__caption">
+              <a class="cert-plate__open" href="assets/certificates/ia-programa-con-agentes.pdf" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="certs.open">Abrir certificado (PDF)</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <span class="cert-plate__issuer" data-i18n="certs.issuer">Emitido por BIG school</span>
+            </figcaption>
+          </figure>
+          <figure class="cert-plate" id="cert-panel-3" role="tabpanel" aria-labelledby="cert-tab-3">
+            <div class="cert-plate__frame">
+              <a class="cert-plate__link" href="assets/certificates/ia-de-0-a-agentes.pdf" target="_blank" rel="noopener noreferrer" tabindex="-1">
+                <picture>
+                  <source type="image/avif" srcset="assets/img/certificates/ia-de-0-a-agentes-640.avif 640w, assets/img/certificates/ia-de-0-a-agentes-1000.avif 1000w, assets/img/certificates/ia-de-0-a-agentes-1400.avif 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px">
+                  <source type="image/webp" srcset="assets/img/certificates/ia-de-0-a-agentes-640.webp 640w, assets/img/certificates/ia-de-0-a-agentes-1000.webp 1000w, assets/img/certificates/ia-de-0-a-agentes-1400.webp 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px">
+                  <img src="assets/img/certificates/ia-de-0-a-agentes-1000.jpg" srcset="assets/img/certificates/ia-de-0-a-agentes-640.jpg 640w, assets/img/certificates/ia-de-0-a-agentes-1000.jpg 1000w, assets/img/certificates/ia-de-0-a-agentes-1400.jpg 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px" width="1400" height="1082" loading="lazy" decoding="async" alt="Certificado de asistencia al Curso de IA «De 0 a Agentes» de BIG school, otorgado a César Alejandro Lamper Rodriguez. Duración: 6 horas. Fecha: 3 de junio de 2026." data-i18n-alt="certs.3.alt">
+                </picture>
+              </a>
+            </div>
+            <figcaption class="cert-plate__caption">
+              <a class="cert-plate__open" href="assets/certificates/ia-de-0-a-agentes.pdf" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="certs.open">Abrir certificado (PDF)</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <span class="cert-plate__issuer" data-i18n="certs.issuer">Emitido por BIG school</span>
+            </figcaption>
+          </figure>
+          <figure class="cert-plate" id="cert-panel-4" role="tabpanel" aria-labelledby="cert-tab-4">
+            <div class="cert-plate__frame">
+              <a class="cert-plate__link" href="assets/certificates/ia-de-0-a-produccion.pdf" target="_blank" rel="noopener noreferrer" tabindex="-1">
+                <picture>
+                  <source type="image/avif" srcset="assets/img/certificates/ia-de-0-a-produccion-640.avif 640w, assets/img/certificates/ia-de-0-a-produccion-1000.avif 1000w, assets/img/certificates/ia-de-0-a-produccion-1400.avif 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px">
+                  <source type="image/webp" srcset="assets/img/certificates/ia-de-0-a-produccion-640.webp 640w, assets/img/certificates/ia-de-0-a-produccion-1000.webp 1000w, assets/img/certificates/ia-de-0-a-produccion-1400.webp 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px">
+                  <img src="assets/img/certificates/ia-de-0-a-produccion-1000.jpg" srcset="assets/img/certificates/ia-de-0-a-produccion-640.jpg 640w, assets/img/certificates/ia-de-0-a-produccion-1000.jpg 1000w, assets/img/certificates/ia-de-0-a-produccion-1400.jpg 1400w" sizes="(max-width: 768px) 92vw, (max-width: 1024px) 56vw, 720px" width="1400" height="1082" loading="lazy" decoding="async" alt="Certificado de iniciación al desarrollo con IA, jornadas «Desarrollo con IA: de 0 a Producción» de BIG school, otorgado a César Alejandro Lamper Rodriguez. Duración: 6 horas. Fecha: 13 de marzo de 2026." data-i18n-alt="certs.4.alt">
+                </picture>
+              </a>
+            </div>
+            <figcaption class="cert-plate__caption">
+              <a class="cert-plate__open" href="assets/certificates/ia-de-0-a-produccion.pdf" target="_blank" rel="noopener noreferrer">
+                <span data-i18n="certs.open">Abrir certificado (PDF)</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7"/><path d="M7 7h10v10"/></svg>
+              </a>
+              <span class="cert-plate__issuer" data-i18n="certs.issuer">Emitido por BIG school</span>
+            </figcaption>
+          </figure>
+          </div>
+
+          <!-- Selector -->
+          <div class="certs__side">
+          <p class="certs__hint">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4.1 12 6"/><path d="m5.1 8-2.9-.8"/><path d="m6 12-1.9 2"/><path d="M7.2 2.2 8 5.1"/><path d="M9.037 9.69a.498.498 0 0 1 .653-.653l11 4.5a.5.5 0 0 1-.074.949l-4.349 1.041a1 1 0 0 0-.74.739l-1.04 4.35a.5.5 0 0 1-.95.074z"/></svg>
+            <span data-i18n="certs.hint">Haz clic en cualquier certificado para visualizarlo</span>
+          </p>
+          <div class="certs__list" role="tablist" aria-orientation="vertical" aria-label="Lista de certificados" data-i18n-aria="certs.list.label">
+          <button type="button" class="cert-row is-active" role="tab" id="cert-tab-1" aria-selected="true" aria-controls="cert-panel-1" tabindex="0">
+            <span class="cert-row__type" data-i18n="certs.type.attendance">Certificado de asistencia</span>
+            <span class="cert-row__title" data-i18n="certs.1.title">Ciberseguridad y Hacking Ético</span>
+            <span class="cert-row__desc"><span class="cert-row__clip"><span class="cert-row__text" data-i18n="certs.1.desc">Técnicas de detección de vulnerabilidades y defensa digital.</span></span></span>
+            <span class="cert-row__meta">
+              <time datetime="2026-11-02" data-i18n="certs.1.date">2 nov 2026</time>
+              <span data-i18n="certs.hours">6 horas</span>
+            </span>
+          </button>
+          <button type="button" class="cert-row" role="tab" id="cert-tab-2" aria-selected="false" aria-controls="cert-panel-2" tabindex="-1">
+            <span class="cert-row__type" data-i18n="certs.type.initiation">Certificado de iniciación</span>
+            <span class="cert-row__title" data-i18n="certs.2.title">Desarrollo con IA: Programa con Agentes</span>
+            <span class="cert-row__desc"><span class="cert-row__clip"><span class="cert-row__text" data-i18n="certs.2.desc">Jornadas formativas para programar con agentes de IA.</span></span></span>
+            <span class="cert-row__meta">
+              <time datetime="2026-07-17" data-i18n="certs.2.date">17 jul 2026</time>
+              <span data-i18n="certs.hours">6 horas</span>
+            </span>
+          </button>
+          <button type="button" class="cert-row" role="tab" id="cert-tab-3" aria-selected="false" aria-controls="cert-panel-3" tabindex="-1">
+            <span class="cert-row__type" data-i18n="certs.type.attendance">Certificado de asistencia</span>
+            <span class="cert-row__title" data-i18n="certs.3.title">Curso de IA: de 0 a Agentes</span>
+            <span class="cert-row__desc"><span class="cert-row__clip"><span class="cert-row__text" data-i18n="certs.3.desc">Dominar la IA, ganar competitividad y entender cómo trabajan los agentes.</span></span></span>
+            <span class="cert-row__meta">
+              <time datetime="2026-06-03" data-i18n="certs.3.date">3 jun 2026</time>
+              <span data-i18n="certs.hours">6 horas</span>
+            </span>
+          </button>
+          <button type="button" class="cert-row" role="tab" id="cert-tab-4" aria-selected="false" aria-controls="cert-panel-4" tabindex="-1">
+            <span class="cert-row__type" data-i18n="certs.type.initiation">Certificado de iniciación</span>
+            <span class="cert-row__title" data-i18n="certs.4.title">Desarrollo con IA: de 0 a Producción</span>
+            <span class="cert-row__desc"><span class="cert-row__clip"><span class="cert-row__text" data-i18n="certs.4.desc">Jornadas formativas para llevar el desarrollo con IA de cero a producción.</span></span></span>
+            <span class="cert-row__meta">
+              <time datetime="2026-03-13" data-i18n="certs.4.date">13 mar 2026</time>
+              <span data-i18n="certs.hours">6 horas</span>
+            </span>
+          </button>
+          </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         AMPLIFY SECTION
+         Official brand colors: #3BF087 green, #0A0A0C dark bg
+         ═══════════════════════════════════════ -->
+    <section class="amplify-section" id="amplify">
+      <div class="amp-glow" aria-hidden="true"></div>
+      <div class="amp-glow amp-glow--secondary" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="amplify__inner">
+
+          <!-- Brand side -->
+          <div class="amplify__brand" data-reveal>
+            <!-- Official Amplify logo -->
+            <div class="amplify__logo">
+              <img class="amplify__logo-isotype" src="assets/amplify/logos/isotype-standalone.svg" alt="" width="70" height="88" aria-hidden="true">
+              <span class="amplify__logo-divider" aria-hidden="true"></span>
+              <img class="amplify__logo-lockup" src="assets/amplify/logos/amplify-lockup-dark.png" alt="Amplify" width="135" height="96">
+            </div>
+
+            <p class="amplify__eyebrow" data-i18n="amplify.eyebrow">MI PROYECTO MÁS GRANDE</p>
+
+            <h2 class="amplify__title">
+              <span data-i18n="amplify.title.1">Las buenas</span>
+              <em class="text-accent-amp text-accent-amp--green" data-i18n="amplify.title.accent1">ideas</em><br>
+              <span data-i18n="amplify.title.2">crecen en</span>
+              <em class="text-accent-amp" data-i18n="amplify.title.accent2">equipo.</em>
+            </h2>
+
+            <p class="amplify__description" data-i18n="amplify.description">
+              En Amplify convertimos desafíos empresariales en productos de software, combinando estrategia, diseño e ingeniería.
+            </p>
+
+            <a href="https://amplify-studio-cl.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn--amplify">
+              <span data-i18n="amplify.cta">Conocer Amplify</span>
+              <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+          </div>
+
+          <!-- Services side -->
+          <div class="amplify__services" data-reveal-group>
+
+            <div class="amp-service">
+              <div class="amp-service__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <p class="amp-service__title" data-i18n="amplify.service.1.title">Ingeniería</p>
+                <p class="amp-service__description" data-i18n="amplify.service.1.desc">Desarrollo de software</p>
+              </div>
+            </div>
+
+            <div class="amp-service">
+              <div class="amp-service__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
+              </div>
+              <div>
+                <p class="amp-service__title" data-i18n="amplify.service.2.title">Producto</p>
+                <p class="amp-service__description" data-i18n="amplify.service.2.desc">Diseño y estrategia</p>
+              </div>
+            </div>
+
+            <div class="amp-service">
+              <div class="amp-service__icon">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M22 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <div>
+                <p class="amp-service__title" data-i18n="amplify.service.3.title">Equipo</p>
+                <p class="amp-service__description" data-i18n="amplify.service.3.desc">Talento y colaboración</p>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="amplify__bottom" data-reveal>
+          <span data-i18n="amplify.bottom.left">AMPLIFY</span>
+          <span data-i18n="amplify.bottom.right">GRANDES IDEAS. EL MEJOR EQUIPO.</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════
+         CONTACT
+         ═══════════════════════════════════════ -->
+    <section class="contact section" id="contacto">
+      <div class="container">
+        <div class="contact__inner" data-reveal>
+          <p class="eyebrow" data-i18n="contact.eyebrow">CONTACTO</p>
+
+          <h2 class="contact__title">
+            <span data-i18n="contact.title.1">¿Tienes un proyecto en</span><br>
+            <span class="text-accent" data-i18n="contact.title.2">mente?</span>
+          </h2>
+
+          <p class="contact__description" data-i18n="contact.description">
+            Me encantaría escuchar tu idea. Cuéntame qué necesitas y encontremos la mejor solución juntos.
+          </p>
+
+          <div class="contact__actions">
+            <a href="https://wa.me/584244303352" target="_blank" rel="noopener noreferrer" class="contact__cta">
+              <span class="contact__cta-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24" fill="currentColor" focusable="false"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+              </span>
+              <span class="contact__cta-text">
+                <span class="contact__cta-label" data-i18n="contact.whatsapp.cta">Escríbeme por WhatsApp</span>
+                <span class="contact__cta-number">+58 424 430 3352</span>
+              </span>
+              <svg class="contact__cta-arrow" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <p class="contact__note" data-i18n="contact.whatsapp.note">Trato directo y personalizado, de tú a tú.</p>
+          </div>
+
+          <div class="contact__routes" data-reveal-group>
+            <div class="contact-route">
+              <p class="contact-route__label" data-i18n="contact.route.1.label">PROYECTO PERSONAL</p>
+              <h3 class="contact-route__title" data-i18n="contact.route.1.title">CL Developer</h3>
+              <p class="contact-route__text" data-i18n="contact.route.1.text">Para proyectos individuales, consultorías y colaboraciones directas.</p>
+              <a href="https://wa.me/584244303352" target="_blank" rel="noopener noreferrer" class="btn btn--primary">
+                <span data-i18n="contact.route.1.cta">Contactar</span>
+                <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+            <div class="contact-route">
+              <p class="contact-route__label" data-i18n="contact.route.2.label">PROYECTO EMPRESARIAL</p>
+              <h3 class="contact-route__title" data-i18n="contact.route.2.title">Amplify</h3>
+              <p class="contact-route__text" data-i18n="contact.route.2.text">Para productos digitales a escala con equipo completo.</p>
+              <a href="https://amplify-studio-cl.vercel.app/" target="_blank" rel="noopener noreferrer" class="btn btn--secondary">
+                <span data-i18n="contact.route.2.cta">Conocer Amplify</span>
+                <svg class="btn__arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ═══════════════════════════════════════
+       FOOTER
+       ═══════════════════════════════════════ -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__inner">
+
+        <!-- Brand -->
+        <div class="footer__brand">
+          <div class="footer__logo">
+            <svg viewBox="0 0 177 126" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <path d="M109 0H54C46 0.6 41.5 4 37.4 7L6.2 38.2C4.3 40.5 1 46.5 0 54V63C0 69 2.5 74.5 7 79.5L31.2 103.6C34 105.8 37 107 40 107H79.5V85H47C32 85 21 73.5 21 59V46C21 31 29 19 42 18H92L109 0Z" fill="currentColor"/>
+              <path d="M91.3 29H110V107H166.8L148 126H91.3Z" fill="currentColor"/>
+              <circle cx="167.8" cy="89.4" r="8.6" fill="#3478F6"/>
+            </svg>
+          </div>
+          <span class="footer__brand-name">CL Developer</span>
+        </div>
+
+        <!-- Nav -->
+        <nav class="footer__nav" aria-label="Navegación del footer">
+          <a href="#inicio" data-i18n="nav.inicio">Inicio</a>
+          <a href="#sobre-mi" data-i18n="nav.sobre-mi">Sobre mí</a>
+          <a href="#proyectos" data-i18n="nav.proyectos">Proyectos</a>
+          <a href="#certificados" data-i18n="nav.certificados">Certificados</a>
+          <a href="#amplify" data-i18n="nav.amplify">Amplify</a>
+          <a href="#contacto" data-i18n="nav.contacto">Contacto</a>
+        </nav>
+
+        <!-- Right -->
+        <div class="footer__right">
+          <div class="footer__social">
+            <a href="https://wa.me/584244303352" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+              <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            </a>
+          </div>
+          <div class="lang-switcher">
+            <button class="lang-switcher__btn is-active" data-lang="es">ES</button>
+            <span class="lang-switcher__sep">/</span>
+            <button class="lang-switcher__btn" data-lang="en">EN</button>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom bar -->
+      <div class="footer__bottom">
+        <div class="footer__copy">
+          <span data-i18n="footer.copy">© 2026 CL Developer. Todos los derechos reservados.</span>
+        </div>
+        <div class="footer__tagline">
+          <span class="footer__tagline-dot"></span>
+          <span data-i18n="footer.bottom.tagline">Ideas. Código. Impacto.</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="assets/js/i18n.js"></script>
+  <script src="assets/js/navigation.js"></script>
+  <script src="assets/js/parametric.js"></script>
+  <script src="assets/js/certificates.js"></script>
+  <script src="assets/js/animations.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
